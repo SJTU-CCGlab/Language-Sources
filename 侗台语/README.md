@@ -4,7 +4,7 @@
 
 单位：上海交通大学人文学院
 
-实验室：上海交通大学中华文化基因智能实验室：https://zc.echaoceshi.com/SJTU/JDjiyin/
+实验室：上海交通大学中华文化基因智能实验室：https://ccg.sjtu.edu.cn
 
 ## 1  数据概况
 
